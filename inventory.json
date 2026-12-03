@@ -1,0 +1,9 @@
+{
+ "rack":"LAB-RACK-01",
+ "rack_units":42,
+ "devices":[
+  {"id":"sw01","type":"switch","serial":"DEMO-SW-001","start_u":40,"height_u":1,"ports":["Eth1","Eth2"]},
+  {"id":"srv01","type":"server","serial":"DEMO-SRV-001","start_u":10,"height_u":2,"ports":["eth0","idrac"]}
+ ],
+ "cables":[{"from":"sw01:Eth1","to":"srv01:eth0","medium":"fiber","label":"LAB-CABLE-001"}]
+}

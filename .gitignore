@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+*.db
+*.sqlite3
+.DS_Store
+*.pcap
+*.pcapng
+private/
+output/
