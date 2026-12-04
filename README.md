@@ -9,7 +9,7 @@ python -m unittest discover -s tests -v
 
 `inventory.json` is synthetic. Replace with anonymized authorized information only. Do not publish real customer rack maps or serial numbers.
 
-# Cisco Network Engineering Labs
+# Data Center Inventory Management & Validation
 Accurate infrastructure inventory data plays a critical role in data center operations, including rack planning, hardware maintenance, cable tracing, asset management, and incident response. This project is a Python-based Data Center Inventory Management and Validation toolkit designed to identify common inventory inconsistencies and improve infrastructure documentation accuracy. The application uses synthetic laboratory data to demonstrate how automated validation can help Data Center Technicians, Network Engineers, and Infrastructure Operations teams maintain reliable equipment records.
 
 The project focuses on detecting overlapping rack-unit allocations, duplicate device serial numbers, invalid cable endpoint references, and missing network port associations. These validation checks help identify potential physical equipment conflicts, inventory discrepancies, and cabling documentation errors. By automating these checks using Python, the toolkit demonstrates how infrastructure teams can reduce manual review effort, improve data consistency, and identify issues before relying on inventory records for operational decisions.
